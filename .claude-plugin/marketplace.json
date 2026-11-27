@@ -1,0 +1,11 @@
+{
+  "name": "titoro-skills",
+  "owner": { "name": "titoro.ai" },
+  "plugins": [
+    {
+      "name": "chart-story",
+      "source": "./plugins/chart-story",
+      "description": "Turn any numbers into a Visual Capitalist-style chart post: one surprising fact, a ranked chart, a headline and a caption."
+    }
+  ]
+}

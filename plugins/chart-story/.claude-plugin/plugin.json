@@ -1,0 +1,6 @@
+{
+  "name": "chart-story",
+  "description": "Turn any numbers into a Visual Capitalist-style chart post.",
+  "version": "1.0.0",
+  "author": { "name": "titoro.ai" }
+}
